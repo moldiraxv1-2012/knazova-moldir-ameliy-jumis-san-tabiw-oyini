@@ -1,0 +1,33 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="6-w"/>
+        <attribute name="authors" value="user"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-19 03:14:15 "/>
+        <attribute name="created" value="dXNlcjtESUdJVEFMX1VaOzIwMjYtMTItMDU7IjA0OjQyOjM1ICI7MjQxOA=="/>
+        <attribute name="edited" value="dXNlcjtESUdJVEFMX1VaOzIwMjYtMTItMDU7IjA1OjAzOjQxICI7MjsyNTIy"/>
+        <attribute name="edited" value="OEp1cDE7RElHSVRBTF9VWjsyMDI2LTEyLTE5OyIwMzoxNDoxNSAiOzI7MjQ4OQ=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="i, a" type="Integer" array="False" size=""/>
+            <assign variable="a" expression="7"/>
+            <output expression="&quot;san kiritin'(1-10):&quot;" newline="True"/>
+            <input variable="i"/>
+            <while expression="i!=a">
+                <if expression="i&gt;a">
+                    <then>
+                        <output expression="&quot;qate kishi san kiritin&quot;" newline="False"/>
+                    </then>
+                    <else>
+                        <output expression="&quot;qate ulken san kiritin&quot;" newline="True"/>
+                    </else>
+                </if>
+                <input variable="i"/>
+            </while>
+            <output expression="&quot;duris&quot;" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
